@@ -1,7 +1,7 @@
-"""Opening and closing prices of an esports match, per bookmaker, with the esports-odds API.
+"""First recorded and closing prices of an esports match, per bookmaker, with the esports-odds API.
 
-The first price a book published is its opening line; its last pre-match price is its
-closing line. Comparing the price you took with the closing line (closing line value)
+The first price we recorded for a book stands for its opening line; its last open pre-match
+price is its closing line. Comparing the price you took with the closing line (closing line value)
 is the usual way to tell whether bets beat the market.
 
     ESODDS_KEY=eo_... python closing_line.py 48213            # match winner

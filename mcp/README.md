@@ -1,10 +1,15 @@
 # esports-odds in AI assistants (MCP)
 
 The hosted MCP server lets an assistant read esports odds: games, matches, current prices
-on every source, price history and live odds. It is part of the paid plans (from Dev).
+on every source, price history and live odds. It is part of the Dev and Pro plans and of
+beta keys; [esports-odds.com](https://esports-odds.com) says which plans are on sale.
 
 - URL: `https://mcp.esports-odds.com/mcp` (Streamable HTTP)
 - Header: `X-API-Key: <your key>` (or `Authorization: Bearer <your key>`)
+
+Without a key, the hosted server answers as a demo: the next few matches of CS2, LoL, Dota 2
+and Valorant, pre-match odds ten minutes late, placeholder source names, no live odds or history.
+Leave the header out to try it; an empty or wrong key gets `401`.
 
 ## Claude Code
 
@@ -66,7 +71,7 @@ hosted one. It needs [uv](https://docs.astral.sh/uv/).
 | `find_matches` | Matches by game, team name and start time |
 | `get_match_odds` | Current odds of a match on every source, best price per outcome |
 | `get_odds_history` | Latest price changes of a market |
-| `get_live_matches` | Matches in play with their live odds (real-time keys) |
+| `get_live_matches` | Matches in play with their live odds (Dev: 15 s late, Pro: real time) |
 
 Try: "Which bookmaker has the best price on Vitality to win their next CS2 match?" or
-"How did Pinnacle's price on T1 move before their last LCK match?"
+"How did the sharp book's price on T1 move before their last LCK match?"
