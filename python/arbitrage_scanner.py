@@ -84,7 +84,8 @@ def arbitrage(market, groups):
 def scan(game=None, limit=100):
     groups = {b["slug"]: b["price_group"] or b["slug"] for b in get("/status")}
     found = []
-    for match in get("/matches", game=game, limit=limit):
+    now = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())  # leave out matches that have started
+    for match in get("/matches", game=game, limit=limit, **{"from": now}):
         if match["independent_sources"] < 2 or match["status"] != "scheduled":
             continue
         odds = get(f"/matches/{match['id']}/odds", phase="prematch")

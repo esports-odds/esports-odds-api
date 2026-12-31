@@ -2,6 +2,7 @@
 
 import json
 import os
+import time
 import urllib.parse
 import urllib.request
 
@@ -37,7 +38,8 @@ def best_prices(match_id):
     return best
 
 
-for match in get("/matches", game="lol", status="scheduled", limit=20):
+now = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())  # leave out matches that have started
+for match in get("/matches", game="lol", status="scheduled", limit=20, **{"from": now}):
     best = best_prices(match["id"])
     if not {"team1", "team2"} <= best.keys():
         continue

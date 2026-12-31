@@ -18,6 +18,7 @@ python python/arbitrage_scanner.py cs2
 | [`python/closing_line.py`](python/closing_line.py) | First recorded and closing price of a match per book, or every observed price change as CSV | [Esports closing line value in Python](https://esports-odds.com/guides/esports-closing-line-python) |
 | [`python/live_ws.py`](python/live_ws.py) | Streams live odds over WebSocket, with game/match filters, heartbeats and reconnects | [Stream live esports odds over WebSocket in Python](https://esports-odds.com/guides/live-esports-odds-websocket-python) |
 | [`python/lol_odds.py`](python/lol_odds.py) | Best League of Legends match winner price across sources, and the margin | [League of Legends odds in Python](https://esports-odds.com/guides/lol-odds-api-python) |
+| [`python/value_alerts.py`](python/value_alerts.py) | Watches upcoming matches and prints prices that stand out from the consensus | [Build an esports betting bot in Python](https://esports-odds.com/guides/esports-betting-bot-python) |
 | [`javascript/best-prices.mjs`](javascript/best-prices.mjs) | Best price per outcome for the next matches of a game (Node 18+) | [Documentation](https://esports-odds.com/docs) |
 | [`mcp/`](mcp/README.md) | Connect Claude, Cursor or VS Code to the esports-odds MCP server | [Esports odds in AI assistants](https://esports-odds.com/guides/esports-odds-mcp) |
 
